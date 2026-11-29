@@ -1,12 +1,15 @@
+<p align="center"><a href="README.md" lang="en">English</a></p>
+
 <a name="3dgames"></a>
 <p align="center"><img src="docs/images/tabletop-dice-banner.png" width="864" alt="3DGames"></p>
 
 <p align="center">
   <a href="https://modrinth.com/plugin/3dgames"><img src="docs/images/readme/modrinth.png" width="120" alt="在 Modrinth 下载 3DGames"></a>
   <a href="https://github.com/GoldenEggOVO/3DGames/releases/tag/v1.0.1"><img src="docs/images/readme/github-releases.png" width="172" alt="在 GitHub 下载 3DGames 1.0.1"></a>
+  <a href="docs/playing.zh-CN.md"><img src="docs/images/readme/player-guide.png" width="178" alt="玩家指南"></a>
+  <a href="docs/server.zh-CN.md"><img src="docs/images/readme/server-guide.png" width="178" alt="服主指南"></a>
+  <a href="https://ko-fi.com/goldeneggovo"><img src="docs/images/readme/ko-fi.png" width="100" alt="在 Ko-fi 支持 GoldenEggOVO"></a>
 </p>
-
-<p align="center"><a href="#install">安装</a> · <a href="docs/playing.zh-CN.md">玩家指南</a> · <a href="docs/server.zh-CN.md">服主指南</a> · <a href="README.md">English</a></p>
 
 在 Minecraft 里玩 **30 种桌游玩法**。四个人围一桌麻将，两个人坐下来一盘国际象棋，也可以独自接着玩上次保存的纸牌接龙。棋子、手牌和骰子都能在桌面上直接操作。
 
