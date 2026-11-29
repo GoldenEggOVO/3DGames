@@ -1,4 +1,4 @@
-<h1 align="center"><img src="docs/images/tabletop-marquee.png" width="864" alt="3DGames"></h1>
+<h1 align="center"><img src="docs/images/tabletop-dice-banner.png" width="864" alt="3DGames"></h1>
 
 <p align="center"><a href="https://github.com/GoldenEggOVO/3DGames/releases/tag/v1.0.1">Download 1.0.1</a> · <a href="https://modrinth.com/plugin/3dgames">Modrinth</a> · <a href="docs/playing.md">Player guide</a> · <a href="docs/server.md">Server guide</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
