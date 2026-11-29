@@ -1,4 +1,5 @@
-<h1 align="center"><img src="docs/images/tabletop-dice-banner.png" width="864" alt="3DGames"></h1>
+<a name="3dgames"></a>
+<p align="center"><img src="docs/images/tabletop-dice-banner.png" width="864" alt="3DGames"></p>
 
 <p align="center">
   <a href="https://modrinth.com/plugin/3dgames"><img src="docs/images/readme/modrinth.png" width="120" alt="在 Modrinth 下载 3DGames"></a>
@@ -9,13 +10,15 @@
 
 在 Minecraft 里玩 **30 种桌游玩法**。四个人围一桌麻将，两个人坐下来一盘国际象棋，也可以独自接着玩上次保存的纸牌接龙。棋子、手牌和骰子都能在桌面上直接操作。
 
-## <img src="docs/images/icon.png" width="28" alt=""> 挑一张桌子
+<p align="center"><img src="docs/images/tabletop-divider.png" width="320" alt=""></p>
+
+### <img src="docs/images/icon.png" width="28" alt=""> 挑一张桌子
 
 **想一个人玩？** 2048、纸牌接龙、猜颜色和记忆卡牌都可以单人开局。选「保存并离开」，下次就能从单人游戏接着玩。
 
 **想和朋友玩？** 建好房间等大家入座；支持陪练的游戏也可以补齐空位开局。潜行并右键桌子即可打开房间选项。
 
-### <img src="docs/images/readme/board.png" width="28" alt=""> 棋盘与牌桌
+#### <img src="docs/images/readme/board.png" width="28" alt=""> 棋盘与牌桌
 
 四个人坐下打麻将，暗牌只有自己能看见；换到国际象棋桌，选中棋子就能在棋盘上点出下一步。麻将可以选立直、广东、四川或台湾规则。
 
@@ -25,7 +28,7 @@
   <br><em>麻将 · 国际象棋 · 游戏内截图</em>
 </p>
 
-### <img src="docs/images/readme/cards.png" width="28" alt=""> 手牌与出牌
+#### <img src="docs/images/readme/cards.png" width="28" alt=""> 手牌与出牌
 
 斗地主先叫地主，再从手里选一组牌打出去。彩八可以点手牌跟颜色或点数，打出万能牌时再选下一轮的颜色。
 
@@ -35,7 +38,7 @@
   <br><em>斗地主（3 人） · 彩八（2～5 人） · 游戏内截图</em>
 </p>
 
-### <img src="docs/images/readme/pawn.png" width="28" alt=""> 骰子与走格
+#### <img src="docs/images/readme/pawn.png" width="28" alt=""> 骰子与走格
 
 飞行棋和大富翁都能在棋盘旁的侧桌上掷骰子。一个要把棋子送回终点，一个要买地、谈交易，在凑齐的同色地产上盖房。
 
@@ -51,7 +54,7 @@
 
 <a name="install"></a>
 
-## <img src="docs/images/readme/install.png" width="28" alt=""> 快速开始
+### <img src="docs/images/readme/install.png" width="28" alt=""> 快速开始
 
 服务端使用 **Java 25**，支持 Paper、Purpur、Spigot、CraftBukkit 和 Folia 的指定 Minecraft 26.x 版本。安装前可查阅[各服务端的兼容版本](docs/server.zh-CN.md#兼容性)。
 
@@ -61,7 +64,9 @@
 
 玩家使用原版客户端即可加入。JAR 内置可选资源包；安装 CraftEngine 后，默认会把素材加入它的统一资源包。
 
-## <img src="docs/images/readme/guide.png" width="28" alt=""> 文档
+<p align="center"><img src="docs/images/tabletop-divider.png" width="320" alt=""></p>
+
+### <img src="docs/images/readme/guide.png" width="28" alt=""> 文档
 
 - [开一局或查规则](docs/playing.zh-CN.md)
 - [配置服务端、命令与权限](docs/server.zh-CN.md)

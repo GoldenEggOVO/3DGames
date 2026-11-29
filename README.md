@@ -1,4 +1,5 @@
-<h1 align="center"><img src="docs/images/tabletop-dice-banner.png" width="864" alt="3DGames"></h1>
+<a name="3dgames"></a>
+<p align="center"><img src="docs/images/tabletop-dice-banner.png" width="864" alt="3DGames"></p>
 
 <p align="center">
   <a href="https://modrinth.com/plugin/3dgames"><img src="docs/images/readme/modrinth.png" width="120" alt="Download 3DGames on Modrinth"></a>
@@ -9,13 +10,15 @@
 
 Play **30 tabletop games and variants** inside Minecraft. Bring four players to a Mahjong table, face a friend across a chessboard, or return to a saved game of Klondike. Players move the pieces, deal cards and roll dice on the table itself.
 
-## <img src="docs/images/icon.png" width="28" alt=""> Find your table
+<p align="center"><img src="docs/images/tabletop-divider.png" width="320" alt=""></p>
+
+### <img src="docs/images/icon.png" width="28" alt=""> Find your table
 
 **Playing solo?** Start 2048, Klondike, Mastermind or Memory. Choose **Save and leave** to continue later from Single Player.
 
 **Playing with friends?** Create a room and wait for everyone to take a seat, or fill the empty seats with practice bots where supported. Sneak and right-click the table to open room options.
 
-### <img src="docs/images/readme/board.png" width="28" alt=""> Boards and tiles
+#### <img src="docs/images/readme/board.png" width="28" alt=""> Boards and tiles
 
 Take one of four seats at a Mahjong table and keep your hand private. Choose Riichi, Guangdong, Sichuan or Taiwan rules. At the chessboard, select a piece and click its destination.
 
@@ -25,7 +28,7 @@ Take one of four seats at a Mahjong table and keep your hand private. Choose Rii
   <br><em>Mahjong · Chess · in-game screenshots</em>
 </p>
 
-### <img src="docs/images/readme/cards.png" width="28" alt=""> Cards in hand
+#### <img src="docs/images/readme/cards.png" width="28" alt=""> Cards in hand
 
 Bid for the landlord in Doudizhu, then select a combination to play. In Color Eight, match the last card by colour or number, or play a wild and choose the next colour.
 
@@ -35,7 +38,7 @@ Bid for the landlord in Doudizhu, then select a combination to play. In Color Ei
   <br><em>Doudizhu (3 players) · Color Eight (2–5 players) · in-game screenshots</em>
 </p>
 
-### <img src="docs/images/readme/pawn.png" width="28" alt=""> Roll and move
+#### <img src="docs/images/readme/pawn.png" width="28" alt=""> Roll and move
 
 Roll on the side table beside either board. In Ludo, race your pawns home. In Monopoly, buy properties, negotiate trades and build houses when you own a complete colour group.
 
@@ -51,7 +54,7 @@ Roll on the side table beside either board. In Ludo, race your pawns home. In Mo
 
 <a name="install"></a>
 
-## <img src="docs/images/readme/install.png" width="28" alt=""> Quick start
+### <img src="docs/images/readme/install.png" width="28" alt=""> Quick start
 
 Use **Java 25** and a supported Minecraft 26.x build of Paper, Purpur, Spigot, CraftBukkit or Folia. Check the [tested versions](docs/server.md#compatibility) for your server.
 
@@ -61,7 +64,9 @@ Use **Java 25** and a supported Minecraft 26.x build of Paper, Purpur, Spigot, C
 
 Players can join with a vanilla client. The JAR includes the optional artwork pack. With CraftEngine installed, the default setup adds the artwork to its unified pack.
 
-## <img src="docs/images/readme/guide.png" width="28" alt=""> Documentation
+<p align="center"><img src="docs/images/tabletop-divider.png" width="320" alt=""></p>
+
+### <img src="docs/images/readme/guide.png" width="28" alt=""> Documentation
 
 - [Start a game or look up its controls](docs/playing.md)
 - [Set up a server, commands and permissions](docs/server.md)
