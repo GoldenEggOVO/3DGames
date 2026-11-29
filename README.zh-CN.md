@@ -1,5 +1,4 @@
-<p align="center"><img src="docs/images/icon.png" width="96" alt=""></p>
-<h1 align="center">3DGames</h1>
+<h1 align="center"><img src="docs/images/tabletop-marquee.png" width="864" alt="3DGames"></h1>
 
 <p align="center"><a href="https://github.com/GoldenEggOVO/3DGames/releases/tag/v1.0.1">下载 1.0.1</a> · <a href="https://modrinth.com/plugin/3dgames">Modrinth</a> · <a href="docs/playing.zh-CN.md">玩家指南</a> · <a href="docs/server.zh-CN.md">服主指南</a> · <a href="README.md">English</a></p>
 
@@ -11,11 +10,13 @@
   <br><em>麻将与国际象棋 · 游戏内截图</em>
 </p>
 
-## 坐下来怎么玩
+## <img src="docs/images/icon.png" width="24" height="24" alt=""> 坐下来怎么玩
 
 - **自己玩。** 2048、纸牌接龙、猜颜色和记忆卡牌都支持单人。选择“保存并离开”即可收桌，下次从“单人游戏”继续。
 - **开房间。** 等好友入座，或补齐陪练后开局。自己的暗牌只有自己能看到，其他玩家可以旁观。
 - **在桌上操作。** 先选棋子，再点目标格；潜行并右键棋桌可以打开房间菜单。[完整游戏列表与玩家指南](docs/playing.zh-CN.md)列出了各游戏人数、麻将规则和专属操作。
+
+<p align="center"><img src="docs/images/tabletop-divider.png" width="320" alt=""></p>
 
 ## 快速开始
 

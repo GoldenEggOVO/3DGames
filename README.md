@@ -1,5 +1,4 @@
-<p align="center"><img src="docs/images/icon.png" width="96" alt=""></p>
-<h1 align="center">3DGames</h1>
+<h1 align="center"><img src="docs/images/tabletop-marquee.png" width="864" alt="3DGames"></h1>
 
 <p align="center"><a href="https://github.com/GoldenEggOVO/3DGames/releases/tag/v1.0.1">Download 1.0.1</a> · <a href="https://modrinth.com/plugin/3dgames">Modrinth</a> · <a href="docs/playing.md">Player guide</a> · <a href="docs/server.md">Server guide</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
@@ -11,11 +10,13 @@ Play **30 tabletop games and variants** inside Minecraft. Bring four players to 
   <br><em>Mahjong and Chess in Minecraft</em>
 </p>
 
-## At the table
+## <img src="docs/images/icon.png" width="24" height="24" alt=""> At the table
 
 - **Play solo.** Start with 2048, Klondike, Mastermind or Memory. Save and leave the table, then resume from the Single Player menu.
 - **Host a room.** Invite friends or fill empty seats with practice bots. Players see their own hands, and spectators can watch the table.
 - **Learn the controls.** Select a piece and its destination to move. Sneak and right-click the table for room options. The [game list and player guide](docs/playing.md) covers player counts, Mahjong variants and game-specific controls.
+
+<p align="center"><img src="docs/images/tabletop-divider.png" width="320" alt=""></p>
 
 ## Quick start
 
