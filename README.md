@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://modrinth.com/plugin/3dgames"><img src="docs/images/readme/modrinth.png" width="120" alt="Download 3DGames on Modrinth"></a>
-  <a href="https://github.com/GoldenEggOVO/3DGames/releases/tag/v1.0.1"><img src="docs/images/readme/github-releases.png" width="172" alt="Download 3DGames 1.0.1 on GitHub"></a>
+  <a href="docs/changelog.md"><img src="docs/images/readme/changelog.png" width="154" alt="Read the changelog"></a>
   <a href="docs/playing.md"><img src="docs/images/readme/player-guide.png" width="178" alt="Player guide"></a>
   <a href="docs/server.md"><img src="docs/images/readme/server-guide.png" width="178" alt="Server guide"></a>
   <a href="https://ko-fi.com/goldeneggovo"><img src="docs/images/readme/ko-fi.png" width="100" alt="Support GoldenEggOVO on Ko-fi"></a>

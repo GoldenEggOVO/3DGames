@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://modrinth.com/plugin/3dgames"><img src="docs/images/readme/modrinth.png" width="120" alt="在 Modrinth 下载 3DGames"></a>
-  <a href="https://github.com/GoldenEggOVO/3DGames/releases/tag/v1.0.1"><img src="docs/images/readme/github-releases.png" width="172" alt="在 GitHub 下载 3DGames 1.0.1"></a>
+  <a href="docs/changelog.zh-CN.md"><img src="docs/images/readme/changelog.png" width="154" alt="查看更新日志"></a>
   <a href="docs/playing.zh-CN.md"><img src="docs/images/readme/player-guide.png" width="178" alt="玩家指南"></a>
   <a href="docs/server.zh-CN.md"><img src="docs/images/readme/server-guide.png" width="178" alt="服主指南"></a>
   <a href="https://ko-fi.com/goldeneggovo"><img src="docs/images/readme/ko-fi.png" width="100" alt="在 Ko-fi 支持 GoldenEggOVO"></a>
